@@ -1,0 +1,291 @@
+{
+  "version": 1,
+  "modules": {
+    "llm": {
+      "step": 0,
+      "done": true,
+      "completed": []
+    },
+    "messages": {
+      "step": 3,
+      "done": true,
+      "completed": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "tools": {
+      "step": 0,
+      "done": true,
+      "completed": []
+    },
+    "loop": {
+      "step": 0,
+      "done": true,
+      "completed": []
+    },
+    "memory": {
+      "step": 2,
+      "done": true,
+      "completed": [
+        0,
+        1,
+        2
+      ]
+    },
+    "mcp": {
+      "step": 0,
+      "done": true,
+      "completed": []
+    },
+    "design": {
+      "step": 0,
+      "done": true,
+      "completed": []
+    }
+  },
+  "cards": {
+    "llm-0": {
+      "box": 2,
+      "due": 1796841000000,
+      "reps": 1,
+      "lapses": 0
+    },
+    "llm-1": {
+      "box": 1,
+      "due": 1796236200000,
+      "reps": 0,
+      "lapses": 0
+    },
+    "llm-2": {
+      "box": 1,
+      "due": 1796236200000,
+      "reps": 0,
+      "lapses": 0
+    },
+    "llm-3": {
+      "box": 2,
+      "due": 1796841000000,
+      "reps": 1,
+      "lapses": 0
+    },
+    "llm-4": {
+      "box": 2,
+      "due": 1796841000000,
+      "reps": 1,
+      "lapses": 0
+    },
+    "messages-0": {
+      "box": 1,
+      "due": 1796236200000,
+      "reps": 0,
+      "lapses": 0
+    },
+    "messages-1": {
+      "box": 2,
+      "due": 1796841000000,
+      "reps": 1,
+      "lapses": 0
+    },
+    "messages-2": {
+      "box": 1,
+      "due": 1796236200000,
+      "reps": 0,
+      "lapses": 0
+    },
+    "messages-3": {
+      "box": 2,
+      "due": 1796841000000,
+      "reps": 1,
+      "lapses": 0
+    },
+    "tools-0": {
+      "box": 2,
+      "due": 1796841000000,
+      "reps": 1,
+      "lapses": 0
+    },
+    "tools-1": {
+      "box": 2,
+      "due": 1796841000000,
+      "reps": 1,
+      "lapses": 0
+    },
+    "tools-2": {
+      "box": 1,
+      "due": 1796322600000,
+      "reps": 0,
+      "lapses": 0
+    },
+    "tools-3": {
+      "box": 2,
+      "due": 1796841000000,
+      "reps": 1,
+      "lapses": 0
+    },
+    "tools-4": {
+      "box": 2,
+      "due": 1796841000000,
+      "reps": 1,
+      "lapses": 0
+    },
+    "loop-0": {
+      "box": 1,
+      "due": 1796322600000,
+      "reps": 0,
+      "lapses": 0
+    },
+    "loop-1": {
+      "box": 2,
+      "due": 1796841000000,
+      "reps": 1,
+      "lapses": 0
+    },
+    "loop-2": {
+      "box": 1,
+      "due": 1796648249998,
+      "reps": 1,
+      "lapses": 1
+    },
+    "loop-3": {
+      "box": 1,
+      "due": 1796322600000,
+      "reps": 0,
+      "lapses": 0
+    },
+    "loop-4": {
+      "box": 2,
+      "due": 1796841000000,
+      "reps": 1,
+      "lapses": 0
+    },
+    "memory-0": {
+      "box": 2,
+      "due": 1796841000000,
+      "reps": 1,
+      "lapses": 0
+    },
+    "memory-1": {
+      "box": 2,
+      "due": 1796841000000,
+      "reps": 1,
+      "lapses": 0
+    },
+    "memory-2": {
+      "box": 1,
+      "due": 1796495400000,
+      "reps": 0,
+      "lapses": 0
+    },
+    "memory-3": {
+      "box": 2,
+      "due": 1796841000000,
+      "reps": 1,
+      "lapses": 0
+    },
+    "memory-4": {
+      "box": 1,
+      "due": 1796495400000,
+      "reps": 0,
+      "lapses": 0
+    },
+    "mcp-0": {
+      "box": 1,
+      "due": 1796668200000,
+      "reps": 0,
+      "lapses": 0
+    },
+    "mcp-1": {
+      "box": 1,
+      "due": 1796668200000,
+      "reps": 0,
+      "lapses": 0
+    },
+    "mcp-2": {
+      "box": 1,
+      "due": 1796668200000,
+      "reps": 0,
+      "lapses": 0
+    },
+    "mcp-3": {
+      "box": 1,
+      "due": 1796668200000,
+      "reps": 0,
+      "lapses": 0
+    },
+    "mcp-4": {
+      "box": 1,
+      "due": 1796668200000,
+      "reps": 0,
+      "lapses": 0
+    },
+    "design-0": {
+      "box": 1,
+      "due": 1796668200000,
+      "reps": 0,
+      "lapses": 0
+    },
+    "design-1": {
+      "box": 1,
+      "due": 1796668200000,
+      "reps": 0,
+      "lapses": 0
+    },
+    "design-2": {
+      "box": 1,
+      "due": 1796668200000,
+      "reps": 0,
+      "lapses": 0
+    },
+    "design-3": {
+      "box": 1,
+      "due": 1796668200000,
+      "reps": 0,
+      "lapses": 0
+    }
+  },
+  "calib": {
+    "1": {
+      "n": 0,
+      "ok": 0
+    },
+    "2": {
+      "n": 30,
+      "ok": 25
+    },
+    "3": {
+      "n": 6,
+      "ok": 6
+    }
+  },
+  "trial": {
+    "best": 14,
+    "passed": true,
+    "attempts": 1
+  },
+  "designs": [
+    {
+      "idea": "Agent will send the reminder email for dues to client.",
+      "field": "finance",
+      "at": 1796629786349,
+      "goal": "It will be for finance and it will automate the reminder.",
+      "tools": "Email Id would be resources.",
+      "code": "OCR for scanning and export to excel, check which has highest debt.",
+      "memory": "RAG",
+      "approval": "sending email via model so keeping send button",
+      "model": "Local, since it can be done by one person it is better to keep t local.",
+      "testing": "conditional input if all conditions are working and email are going through."
+    }
+  ],
+  "missions": {},
+  "studyDays": [
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-05",
+    "2026-12-07"
+  ],
+  "theme": "dark",
+  "earnedAt": null
+}
